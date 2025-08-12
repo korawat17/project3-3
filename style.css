@@ -1,0 +1,743 @@
+/* การตั้งค่าพื้นฐาน */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Kanit', sans-serif;
+    color: white;
+    background-color: #000;
+}
+
+/* ส่วน Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 10px 0;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #999;
+}
+
+.employee-btn {
+    background-color: #007bff;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.employee-btn:hover {
+    background-color: #0056b3;
+}
+
+/* ส่วน Hero Section */
+.hero-section {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url('https://mitrwater.com/wp-content/uploads/2023/08/%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%88%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%9B%E0%B8%B2-scaled.jpg'); /* ใส่ชื่อไฟล์รูปภาพของคุณที่นี่ */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 80px;
+    position: relative; /* เพิ่มเพื่อให้สามารถใส่ overlay ได้ */
+}
+
+.hero-content {
+    position: relative;
+    padding: 20px;
+}
+
+.company-name {
+    font-size: 5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: white;
+}
+
+.slogan {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 3rem;
+    color: white;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    color: #999;
+}
+
+.icon-box {
+    width: 120px;
+    height: 120px;
+    border: 2px solid white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.menu-item:hover .icon-box {
+    border-color: #999;
+}
+
+.menu-text {
+    font-size: 1rem;
+    text-align: center;
+}
+
+/* ส่วน footer */
+.contact-section {
+    padding: 50px 20px;
+    background-color: #f8f9fa;
+    color: #333;
+    text-align: center;
+}
+
+.contact-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contact-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #0d47a1;
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.contact-item i {
+    color: #1e88e5;
+    font-size: 1.2rem;
+}
+
+.social-media {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-media a {
+    color: #0d47a1;
+    font-size: 2rem;
+    transition: color 0.3s ease;
+}
+
+.social-media a:hover {
+    color: #1e88e5;
+}
+
+/* Style สำหรับหน้าบริการ */
+.services-header {
+    background-color: #e0f2f7;
+    color: #0d47a1;
+    text-align: center;
+    padding: 100px 20px 50px;
+}
+
+.services-header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.services-header p {
+    font-size: 1.2rem;
+}
+
+.services-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.service-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon {
+    font-size: 3rem;
+    color: #1e88e5;
+    background-color: #e0f2f7;
+    padding: 20px;
+    border-radius: 50%;
+}
+
+.service-details h3 {
+    font-size: 2rem;
+    color: #0d47a1;
+    margin-top: 0;
+}
+
+.service-details p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.price-list {
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 15px;
+}
+
+.price-list li {
+    font-size: 1rem;
+    color: #333;
+    background-color: #f1f8e9;
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Style สำหรับหน้า Portfolio */
+.portfolio-header {
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+    padding: 100px 20px 50px;
+}
+
+.portfolio-header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.portfolio-header p {
+    font-size: 1.2rem;
+}
+
+.portfolio-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-item {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.project-item:hover {
+    transform: translateY(-10px);
+}
+
+.project-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-item h3 {
+    font-size: 1.5rem;
+    color: #0d47a1;
+    margin: 15px 15px 5px;
+}
+
+.project-item p {
+    font-size: 1rem;
+    color: #555;
+    margin: 0 15px 15px;
+}
+
+/* Style สำหรับหน้า Login */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+    padding-top: 60px;
+}
+
+.login-form {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-form h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-group i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px 12px 45px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    font-family: 'Kanit', sans-serif;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #0d47a1;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #0d47a1;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    background-color: #1e88e5;
+}
+
+.forgot-password {
+    display: block;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #0d47a1;
+    text-decoration: none;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+/* Style สำหรับหน้าแดชบอร์ด */
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+    padding-top: 60px;
+    text-align: center;
+    color: #333;
+}
+
+.dashboard-container h2 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.dashboard-container p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.dashboard-container ul {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.dashboard-container ul li {
+    font-size: 1.1rem;
+    background-color: #fff;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logout-btn {
+    padding: 12px 30px;
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: #c82333;
+}   
+/* Style สำหรับส่วนจัดการผลงานใน Dashboard */
+.admin-panel {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.admin-panel h3 {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.add-btn {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.add-btn:hover {
+    background-color: #218838;
+}
+
+.management-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.portfolio-item-admin {
+    display: flex;
+    align-items: center;
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.portfolio-item-admin img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 20px;
+}
+
+.portfolio-item-admin .item-details {
+    flex-grow: 1;
+    color: #333;
+}
+
+.portfolio-item-admin .item-details h4 {
+    margin: 0 0 5px;
+    font-size: 1.2rem;
+}
+
+.portfolio-item-admin .item-details p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.portfolio-item-admin .item-actions button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-left: 10px;
+    color: #0d47a1;
+    transition: color 0.3s ease;
+}
+
+.portfolio-item-admin .item-actions button:hover {
+    color: #1e88e5;
+}
+
+.portfolio-item-admin .item-actions button i {
+    margin-right: 5px;
+}
+/* Style สำหรับฟอร์มเพิ่ม/แก้ไขผลงาน */
+.portfolio-form-container {
+    background-color: #f0f2f5;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: none; /* ซ่อนฟอร์มเริ่มต้น */
+}
+
+.portfolio-form-container h4 {
+    margin-top: 0;
+    color: #333;
+}
+
+.portfolio-form-container .input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.portfolio-form-container label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: bold;
+}
+
+.portfolio-form-container input[type="text"],
+.portfolio-form-container textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.portfolio-form-container textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.submit-btn, .cancel-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-right: 10px;
+}
+
+.submit-btn {
+    background-color: #0d47a1;
+    color: white;
+}
+
+.cancel-btn {
+    background-color: #6c757d;
+    color: white;
+}
+/* ในไฟล์ style.css */
+
+/* ในไฟล์ style.css */
+
+.dashboard-container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.admin-panel {
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.add-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 15px;
+    /* เพิ่มโค้ดนี้ */
+    position: relative;
+    z-index: 10;
+}
+
+.add-btn:hover {
+    background-color: #0056b3;
+}
+
+/* เพิ่มโค้ดสำหรับ form-container เพื่อแก้ไขปัญหาการซ้อนทับ */
+.portfolio-form-container,
+#service-form-container {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 15px;
+    position: relative; /* สำคัญมาก */
+    z-index: 20; /* สำคัญมาก ให้ฟอร์มอยู่ด้านบน */
+}
+
+.management-list {
+    margin-top: 20px;
+    position: relative;
+    z-index: 5;
+}
+/* เพิ่มโค้ดนี้ที่ท้ายไฟล์ style.css */
+
+.about-us-container {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-us-container h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #007bff;
+}
+
+.company-description {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.team-heading {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 30px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.team-heading::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background-color: #007bff;
+}
+
+.employee-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.employee-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.employee-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.employee-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #007bff;
+}
+
+.employee-card h4 {
+    font-size: 22px;
+    margin-bottom: 5px;
+    color: #007bff;
+}
+
+.employee-card p {
+    font-size: 16px;
+    color: #555;
+    margin: 0;
+}
